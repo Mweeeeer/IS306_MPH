@@ -1,0 +1,119 @@
+IS306 LINUX ESSENTIALS – COMMAND LOG
+
+1. whoami
+Purpose: Displays the current Linux username.
+Output: Displays the username of the current user.
+
+2. pwd
+Purpose: Displays the current working directory.
+Output: Shows the full path of the current directory.
+
+3. date
+Purpose: Displays the system date and time.
+Output: Shows the current system date and time.
+
+4. uname -a
+Purpose: Displays Linux kernel and system information.
+Output: Shows system and kernel details.
+
+5. ls
+Purpose: Lists files and directories.
+Output: Displays the contents of the current directory.
+
+6. ls -l
+Purpose: Displays files and directories in detailed format.
+Output: Shows permissions, ownership, file size, and modification date.
+
+7. ls -a
+Purpose: Displays all files, including hidden files.
+Output: Includes hidden entries beginning with a dot.
+
+8. cd ..
+Purpose: Moves to the parent directory.
+Output: Changes the current working directory to its parent.
+
+9. cd ~
+Purpose: Returns to the user's home directory.
+Output: Opens the home directory.
+
+10. mkdir
+Purpose: Creates a new directory.
+Output: Created the IS306_Linux_Practice workspace and its subdirectories.
+
+11. touch
+Purpose: Creates an empty file.
+Output: Created linux_commands.txt and temporary.txt.
+
+12. echo
+Purpose: Writes text into a file.
+Output: Added laboratory text to linux_commands.txt.
+
+13. cat
+Purpose: Displays the contents of a file.
+Output: Displayed the two lines stored in linux_commands.txt.
+
+14. cp
+Purpose: Copies a file from one location to another.
+Output: Created linux_commands_copy.txt inside the notes directory.
+
+15. mv
+Purpose: Moves or renames a file.
+Output: Moved linux_commands.txt into the reports directory.
+
+16. rm
+Purpose: Removes a file.
+Output: Removed temporary.txt.
+
+17. grep
+Purpose: Searches for specific text inside a file.
+Output: Found the text containing IS306 in reports/linux_commands.txt.
+
+18. wc -l
+Purpose: Counts the number of lines in a file.
+Output: Displayed the line count of reports/linux_commands.txt.
+
+19. head -n 5
+Purpose: Displays the first five lines of a file.
+Output: Displayed the beginning of the specified file.
+
+20. tail -n 5
+Purpose: Displays the last five lines of a file.
+Output: Displayed the ending of the specified file.
+
+21. chmod 644
+Purpose: Changes file permissions.
+Output: Set the file permissions to allow the owner to read and write, while group and others can read.
+
+22. free -h
+Purpose: Displays memory usage in human-readable format.
+Output: Shows total, used, and available memory.
+
+23. df -h
+Purpose: Displays filesystem disk space usage.
+Output: Shows disk space information in human-readable format.
+
+24. ps
+Purpose: Displays currently running processes.
+Output: Listed active processes.
+
+25. top
+Purpose: Monitors running processes and system resource usage.
+Output: Displayed a live process and resource monitor.
+
+26. hostname
+Purpose: Displays the computer's hostname.
+Output: Shows the system's host name.
+
+27. ip addr
+Purpose: Displays network interface information and IP addresses.
+Output: Listed available network interfaces and their addresses.
+
+28. ping -c 4 example.com
+Purpose: Tests network connectivity to a host.
+Output: Displayed the connectivity results for four ping requests.
+
+29. curl -I https://example.com
+Purpose: Requests the HTTP headers of a website.
+Output: Displayed the HTTP response headers.
+
+Note: The output notes summarize the results of the commands executed during the laboratory activity.
